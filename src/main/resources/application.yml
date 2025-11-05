@@ -1,0 +1,56 @@
+spring:
+  cloud:
+    gateway:
+      httpclient:
+      default-filters:
+        - DedupeResponseHeader=Access-Control-Allow-Credentials Access-Control-Allow-Origin
+      globalcors:
+        corsConfigurations:
+          '[/**]':
+            allowedOrigins: "*"
+            allowedMethods:
+              - GET
+              - POST
+              - PUT
+              - DELETE
+      routes:
+        - id: user-service
+          uri: lb://user-service
+          predicates:
+            - Path=/square/v1/**
+          filters:
+            - name: CircuitBreaker
+              args:
+                name: GenysisUserCircuitBreaker
+                fallbackUri: forward:/fallback/response/message
+            - RewritePath=/(?<segment>.*), /$\{segment}
+        - id: vendor-management-service
+          uri: lb://vendor-management-service
+          predicates:
+            - Path=/api/square/vendor/**
+          filters:
+            - name: CircuitBreaker
+              args:
+                name: GenysisUserCircuitBreaker
+                fallbackUri: forward:/fallback/response/message
+            - RewritePath=/(?<segment>.*), /$\{segment}
+        - id: pac-service
+          uri: lb://pac-service
+          predicates:
+            - Path=/api/square/pac/**
+          filters:
+            - name: CircuitBreaker
+              args:
+                name: GenysisUserCircuitBreaker
+                fallbackUri: forward:/fallback/response/message
+            - RewritePath=/(?<segment>.*), /$\{segment}
+        - id: square-department-service
+          uri: lb://square-department-service
+          predicates:
+            - Path=/api/square/department/**
+          filters:
+            - name: CircuitBreaker
+              args:
+                name: GenysisUserCircuitBreaker
+                fallbackUri: forward:/fallback/response/message
+            - RewritePath=/(?<segment>.*), /$\{segment}
