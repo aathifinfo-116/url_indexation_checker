@@ -10,9 +10,9 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'vite.svg'],
       manifest: {
-        name: 'Hospital Dashboard',
-        short_name: 'Hospital',
-        description: 'A web application for hospital management.',
+        name: 'Indexation Dashboard',
+        short_name: 'Indexation',
+        description: 'A web application for Indexation management.',
         theme_color: '#ffffff',
         icons: [
           {
@@ -45,5 +45,6 @@ export default defineConfig({
         }
       }
     }
-  }
+  },
+  base: '/url_indexation_checker/'
 })
