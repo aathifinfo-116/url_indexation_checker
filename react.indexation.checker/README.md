@@ -1,4 +1,4 @@
-# 🚀 URL Indexation Checker Dashboard (Frontend)
+# URL Indexation Checker Dashboard (Frontend)
 
 This is the interactive React-based frontend for the **URL Indexation Checker Dashboard**. It provides a real-time interface to manage, visualize, and trigger indexation checks for websites, ensuring data transparency through advanced analytics. The application features a fully responsive design, optimized for seamless performance across desktop web, tablet, and mobile devices.
 ---
@@ -100,7 +100,6 @@ $ npm run dev
 ```
 
 
-
 Once the application is running, the dashboard is accessible at:
 
 > **Access URL**: [http://localhost:5173/](https://www.google.com/search?q=http://localhost:5173/)
@@ -111,19 +110,14 @@ Once the application is running, the dashboard is accessible at:
 
 The system is designed to handle the specific sample data requirements provided in the assignment:
 
-* 
-**10 Indexed URLs** (Green Status) 
+*  **10 Indexed URLs** (Green Status) 
 
 
-* 
-**10 Not Indexed URLs** (Red Status) 
+*  **10 Not Indexed URLs** (Red Status) 
 
 
-* 
-**10 Fake/Invalid URLs** (Grey Status) 
+*  **10 Fake/Invalid URLs** (Grey Status) 
 
 
 
 The pre-configured file `Sample Data Url Checker.xlsx` is available in the **public folder** of the backend project for testing these categories. 
-
-**Would you like me to help you configure the React routes to ensure the Sidebar correctly highlights the active page?**
