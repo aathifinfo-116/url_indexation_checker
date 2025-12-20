@@ -37,7 +37,6 @@ const  ENV = process.env.ENV_MODE;
         username: config.get<string>('database.username'),
         password: config.get<string>('database.password'),
         database: config.get<string>('database.name'),
-        // Auto-load @Entity() classes from project
         autoLoadEntities: config.get<boolean>('database.autoLoadEntities'),
         synchronize: config.get<boolean>('database.synchronize'), 
       }),

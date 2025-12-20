@@ -7,7 +7,7 @@ export const appConfig = () => {
             port: Number(process.env.DB_PORT) || 5432,     
             name: process.env.DB_NAME || 'indexation_checker',
             username: process.env.DB_USERNAME || 'postgres',
-            password: 'aATHIF123#',
+            password: process.env.DB_PASSWORD || 'Y --- IGNORE ---',
             synchronize: true, 
             autoLoadEntities: true,
         }

@@ -30,6 +30,7 @@ export class AuthService {
 
         const payload = { sub: user.id, email: user.email, role: user.role };
         
+        // Return token and user details
         return {
             token: this.jwtService.sign(payload),
             user: {
