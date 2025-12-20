@@ -1,6 +1,8 @@
 # URL Indexation Checker Dashboard (Frontend)
 
 This is the interactive React-based frontend for the **URL Indexation Checker Dashboard**. It provides a real-time interface to manage, visualize, and trigger indexation checks for websites, ensuring data transparency through advanced analytics. The application features a fully responsive design, optimized for seamless performance across desktop web, tablet, and mobile devices.
+
+
 ---
 
 ## 🛠 Tech Stack
@@ -42,6 +44,8 @@ The primary landing page provides a high-level summary of the system's current s
 
 * **Weekly Indexation Data**: A Bar chart displaying activity frequency over the current week. (partially mocked for visualization). 
 
+![alt text](image-3.png)
+
 
 ### **2. Indexations Management**
 
@@ -62,6 +66,7 @@ A comprehensive interface to manage and audit specific URL records.
 
 * **Real-time Analytics Summary**: Displays the **Top Indexation Performance** and **Weekly Status** using real data fetched from the PostgreSQL backend. 
 
+![alt text](image-1.png)
 
 ### **3. Add New Indexation**
 
@@ -71,6 +76,7 @@ A dedicated page to register individual URLs into the monitoring system in real-
 
 * **Validation**: Built-in logic to ensure URLs follow the correct protocol before submission. 
 
+![alt text](image-2.png)
 
 ---
 
